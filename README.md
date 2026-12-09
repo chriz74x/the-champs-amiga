@@ -1,6 +1,6 @@
 # Basic Intro — The Champs
 
-A native web reconstruction of the Amiga intro announcing the cooperation between The Champs and The Bitstoppers. Release year unconfirmed.
+A native web reconstruction of the Amiga intro announcing the cooperation between The Champs and The Bitstoppers. Release year 1988.
 
 [Run the intro in your browser](https://chriz74x.github.io/the-champs-amiga/index.html)
 
